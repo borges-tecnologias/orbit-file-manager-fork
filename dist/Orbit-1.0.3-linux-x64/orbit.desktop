@@ -1,0 +1,26 @@
+[Desktop Entry]
+Type=Application
+Name=Orbit
+GenericName=File Manager
+GenericName[pt_BR]=Gerenciador de arquivos
+Comment=A fast, modern file manager
+Comment[pt_BR]=Um gerenciador de arquivos rápido e moderno
+Exec=@BIN@ %U
+Icon=orbit-file-manager
+Terminal=false
+Categories=System;FileTools;FileManager;
+MimeType=inode/directory;
+Keywords=files;folders;explorer;browser;
+Keywords[pt_BR]=arquivos;pastas;explorador;navegador;files;folders;
+StartupWMClass=orbit
+Actions=NewWindow;Trash;
+
+[Desktop Action NewWindow]
+Name=New Window
+Name[pt_BR]=Nova janela
+Exec=@BIN@
+
+[Desktop Action Trash]
+Name=Open the Trash
+Name[pt_BR]=Abrir a Lixeira
+Exec=@BIN@ trash:///
